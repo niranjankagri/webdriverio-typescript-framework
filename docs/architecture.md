@@ -78,6 +78,7 @@ What happens around it without a line in the test:
 
 Other specs use the browser checks the same way, e.g. TC-102 ends with
 `await waitForOrderResponse(201)` and `await expectNoJavaScriptErrors()`, and TC-108 replaces the
-catalogue response with `failProductsRequest()` (`browser.mock`) before opening the page.
+catalogue response with `failProductsRequest()` (`browser.mock`; on Chrome a preload script, because Chrome 158
+never reports the intercepted `fetch()`) before opening the page.
 
 To see the failure side for real, run `npm run test:failure-demo` (README, "When a test fails").
