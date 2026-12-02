@@ -13,7 +13,7 @@ A portfolio-ready browser automation framework built with WebdriverIO, TypeScrip
 - A deterministic demo shop with product and order APIs.
 - 10 browser tests (catalogue, bag, checkout, validation, failure handling) written with Mocha, a page object and component objects.
 - Chrome and Firefox support, including headless runs; CI runs both.
-- Network mocking with `browser.mock` (WebDriver BiDi) to test what the shop does when its API fails.
+- Network mocking with `browser.mock` (WebDriver BiDi) to test what the shop does when its API fails. On Chrome 158, BiDi interception stalls the page's `fetch()`, so Chrome uses a preload script (`browser.addInitScript`) for the same failure until Chrome fixes it.
 - Fast HTTP route tests using Node’s built-in test runner.
 - JUnit and Allure reports, with sanitized failure details and screenshots when available.
 - Optional Karate API contracts and Stryker mutation testing for diagnostic redaction.
@@ -43,7 +43,7 @@ A portfolio-ready browser automation framework built with WebdriverIO, TypeScrip
 | TC-105 | The bag starts empty, without a checkout form or total | smoke |
 | TC-106 | The one-item-per-order rule is explained and no order is sent | regression |
 | TC-107 | The confirmed order is stored on the server (checked through the API) | regression |
-| TC-108 | A failing catalogue request is reported to the customer (`browser.mock`) | regression |
+| TC-108 | A failing catalogue request is reported to the customer (`browser.mock`; preload script on Chrome) | regression |
 | TC-109 | The server's rejection of an order is shown with its reason | regression |
 | TC-110 | An order the browser's form validation rejects is not sent | regression |
 
