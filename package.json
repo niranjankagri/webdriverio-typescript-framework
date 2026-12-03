@@ -40,6 +40,9 @@
   },
   "overrides": {
     "qs": "6.16.1",
-    "minimatch": "11.0.9"
+    "minimatch": "11.0.9",
+    "mocha": {
+      "glob": "14.0.7"
+    }
   }
 }
