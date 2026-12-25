@@ -193,3 +193,7 @@ test/scripts/           Unit tests for the scripts
 docs/                   Architecture overview, README screenshots
 artifacts/              Generated reports and failure evidence
 ```
+
+## License
+
+[MIT](LICENSE)
