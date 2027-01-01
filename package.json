@@ -24,10 +24,10 @@
     "test:failure-demo": "node ./scripts/run-tests.mjs --headless --spec ./test/failure-demo/evidence.e2e.ts"
   },
   "devDependencies": {
-    "@stryker-mutator/core": "^10.1.1",
-    "@stryker-mutator/typescript-checker": "^10.1.1",
+    "@stryker-mutator/core": "^10.3.0",
+    "@stryker-mutator/typescript-checker": "^10.3.0",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@wdio/allure-reporter": "^10.2.0",
     "@wdio/cli": "^10.2.0",
     "@wdio/globals": "^10.2.0",
@@ -35,7 +35,7 @@
     "@wdio/local-runner": "^10.2.0",
     "@wdio/mocha-framework": "^10.2.0",
     "@wdio/spec-reporter": "^10.2.0",
-    "tsx": "^4.19.0",
+    "tsx": "^4.23.18",
     "typescript": "^7.0.2"
   },
   "overrides": {
